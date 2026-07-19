@@ -1,0 +1,6 @@
+{
+  "name": "Fyonder Properties",
+  "description": "A modern, premium corporate website for Fyonder Properties, offering professional real estate consulting, buying, selling, investment guidance, and property management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
